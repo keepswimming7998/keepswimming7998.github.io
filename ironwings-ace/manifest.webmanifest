@@ -1,7 +1,7 @@
 {
-  "name": "IRON WINGS: ACE",
-  "short_name": "IRON WINGS",
-  "description": "2차대전 바다 위 공중전 — 폰으로 하는 3인칭 비행 게임",
+  "name": "WAVE OF FIRE: ACE",
+  "short_name": "Wave of Fire",
+  "description": "WAVE OF FIRE: ACE — 2차대전 바다 위 3D 공중전 (Project JjamJjami)",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
@@ -10,7 +10,14 @@
   "theme_color": "#2a2d20",
   "lang": "ko",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    { "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
