@@ -1,28 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>keepswimming</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1625">
+<meta name="description" content="Project JjamJjami — independent games. Explore WAVE OF FIRE: ACE, our 3D arcade air combat game.">
+<title>Project JjamJjami | Independent Games</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.65 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; max-width: 640px; margin: 0 auto; padding: 40px 20px; }
-  h1 { font-size: 1.6rem; }
-  h2 { font-size: 1.15rem; margin-top: 2rem; }
-  ul { padding-left: 1.2rem; }
+:root{color-scheme:dark;--bg:#091321;--panel:#122338;--ink:#f5f7fb;--muted:#bac9d8;--gold:#ffc069;--line:#2e4359}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink)}a{color:var(--gold);text-underline-offset:4px}button,a{touch-action:manipulation}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#0d1a2a}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:20px 0}.brand{color:var(--ink);font-weight:850;letter-spacing:.08em;text-decoration:none;font-size:15px}.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:.17em;font-weight:500}.nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.nav a{font-size:13px;text-decoration:none;color:var(--muted)}.lang{display:flex;gap:3px;border:1px solid var(--line);border-radius:8px;padding:3px}.lang button{font:inherit;font-size:12px;border:0;border-radius:5px;padding:7px 10px;color:var(--muted);background:transparent;cursor:pointer}.lang button[aria-pressed=true]{color:#0b1523;background:var(--gold);font-weight:700}
+main{padding:34px 0 48px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--gold);margin:0 0 12px}.hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:radial-gradient(ellipse at 85% 0%,#294e70 0%,#12283e 42%,#101e30 72%);box-shadow:0 20px 45px #0003}.hero-copy{padding:clamp(22px,4vw,48px)}h1{font-size:clamp(40px,6.3vw,76px);line-height:.94;letter-spacing:-.045em;margin:16px 0 20px;font-weight:950;font-style:italic;text-shadow:0 3px 0 #0004}h1 span{display:block;color:var(--gold);font-size:1.18em}.hero h2{font-size:clamp(20px,2.5vw,30px);line-height:1.35;margin:0 0 12px}.hero p:not(.eyebrow){color:var(--muted);margin:0 0 20px}.hero-art{height:100%;min-height:340px;position:relative;overflow:hidden;background:#1b496d}.hero-art img{height:100%;width:100%;object-fit:cover;position:absolute;inset:0}.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14283d77,transparent 35%)}.status{display:inline-flex;align-items:center;gap:8px;border-radius:7px;background:var(--gold);color:#162033;font-weight:800;font-size:14px;padding:12px 16px}.dot{width:7px;height:7px;border-radius:50%;background:#162033}.section{margin-top:42px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}.section h2{font-size:26px;line-height:1.2;margin:0}.section p{color:var(--muted)}.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tile,.box{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px}.tile .number{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.12em}.tile h3,.box h3{font-size:20px;margin:8px 0 7px}.tile p,.box p{font-size:14px;margin:0;color:var(--muted)}.promo{display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}.promo img{display:block;width:100%;max-width:420px;height:auto;border-radius:10px;border:1px solid var(--line)}.promo figure{margin:0}.promo figcaption{font-size:12px;color:var(--muted);margin-top:8px}.catalog{display:grid;grid-template-columns:1fr 1fr;gap:12px}.links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:14px}.links a{font-size:14px}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.footer-row p{margin:0}
+html[lang=ko] .en,html[lang=en] .ko{display:none}
+@media(max-width:720px){.wrap{width:calc(100% - 32px)}main{padding-top:20px}.top{padding:15px 0}.nav{gap:12px}.hero{grid-template-columns:1fr}.hero-copy{padding:24px}.hero-art{min-height:0;aspect-ratio:16/9;grid-row:1}.hero-art img{object-position:center 49%}.hero-art:after{background:linear-gradient(0deg,#14283d66,transparent 40%)}.modes{grid-template-columns:1fr}.promo,.catalog{grid-template-columns:1fr}.section{margin-top:32px}.tile,.box{padding:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<h1>keepswimming</h1>
-<p>작은 게임을 만듭니다. · Small games, made with care.</p>
-
-<h2>SAVE MOMO</h2>
-<ul>
-  <li><a href="privacy.html">개인정보처리방침 · Privacy Policy</a></li>
-  <li><a href="terms.html">이용약관 · Terms of Service</a></li>
-</ul>
-
-<h2>문의 · Contact</h2>
-<p><a href="mailto:keepswimming7998@gmail.com">keepswimming7998@gmail.com</a></p>
+<header><div class="wrap top"><a class="brand" href="./">PROJECT JJAMJJAMI<small>INDEPENDENT GAME STUDIO</small></a><nav class="nav" aria-label="Main navigation"><a href="#games">Games</a><a href="#support">Support</a><div class="lang" aria-label="Language"><button type="button" id="ko" aria-pressed="true">한국어</button><button type="button" id="en" aria-pressed="false">EN</button></div></nav></div></header>
+<main class="wrap" id="games">
+<section class="hero" aria-label="WAVE OF FIRE: ACE">
+<div class="hero-copy"><p class="eyebrow">FEATURED GAME · 3D ARCADE AIR COMBAT</p><h1>WAVE OF FIRE<span>ACE</span></h1>
+<h2 class="ko">지금 출격하라.<br>하늘의 에이스가 되어라.</h2><h2 class="en">Take flight.<br>Become the ACE.</h2>
+<p class="ko">전투기를 조종하고, 다양한 임무를 완수하고, 몰려오는 적기와 맞서 아군 편대를 승리로 이끄세요.</p><p class="en">Master your aircraft, complete missions, survive enemy waves and lead your squadron to victory.</p>
+<span class="status"><span class="dot"></span><span class="ko">Google Play 출시 예정</span><span class="en">Coming to Google Play</span></span></div>
+<div class="hero-art"><img src="ironwings-ace/icon-512.png" alt="Blue propeller fighter aircraft against a bright blue sky" width="512" height="512"></div>
+</section>
+<section class="section" aria-labelledby="modes"><div class="section-head"><div><p class="eyebrow">PLAY YOUR WAY</p><h2 id="modes"><span class="ko">세 가지 전투 모드</span><span class="en">Three ways to fly</span></h2></div></div>
+<div class="modes"><article class="tile"><span class="number">01 / CAMPAIGN</span><h3><span class="ko">캠페인</span><span class="en">Campaign</span></h3><p class="ko">다양한 전장의 임무에 도전하고 새로운 모드를 해금하세요.</p><p class="en">Complete missions across battlefields and unlock new modes.</p></article>
+<article class="tile"><span class="number">02 / ENDLESS SKY</span><h3><span class="ko">끝없는 하늘</span><span class="en">Endless Sky</span></h3><p class="ko">끊임없이 몰려오는 적기를 상대하고 최고 기록에 도전하세요.</p><p class="en">Survive successive enemy waves and chase a new high score.</p></article>
+<article class="tile"><span class="number">03 / TEAM BATTLE</span><h3><span class="ko">팀 배틀</span><span class="en">Team Battle</span></h3><p class="ko">아군 AI 편대와 함께 3대3 공중전을 펼치세요.</p><p class="en">Fight alongside AI wingmen in intense 3v3 air battles.</p></article></div></section>
+<section class="section"><div class="box promo"><div><p class="eyebrow">FROM THE HANGAR</p><h2><span class="ko">나만의 전투기로 출격</span><span class="en">Make the sky yours</span></h2><p class="ko">새로운 기체를 해금하고 강화하며 더 강한 도전에 맞서세요.</p><p class="en">Unlock and upgrade aircraft to take on tougher challenges.</p></div><figure><img src="assets/ace-promo-preview.jpg" width="320" height="92" alt="WAVE OF FIRE ACE promotional concept with fighter planes and three game modes" loading="lazy"><figcaption><span class="ko">홍보 이미지 시안 · 실제 게임 화면과 다를 수 있습니다.</span><span class="en">Promotional concept art; actual gameplay may differ.</span></figcaption></figure></div></section>
+<section class="section" id="support"><div class="section-head"><div><p class="eyebrow">GAMES &amp; SUPPORT</p><h2><span class="ko">게임 및 고객지원</span><span class="en">Games &amp; support</span></h2></div></div><div class="catalog"><article class="box"><h3>WAVE OF FIRE: ACE</h3><p>3D arcade air combat</p><div class="links"><a href="ace/privacy.html#ko"><span class="ko">개인정보처리방침</span><span class="en">Privacy Policy</span></a><a href="ace/terms.html#ko"><span class="ko">이용약관</span><span class="en">Terms of Service</span></a><a href="ace/support.html#ko"><span class="ko">고객지원</span><span class="en">Customer Support</span></a></div></article>
+<article class="box"><h3>SAVE MOMO</h3><p><span class="ko">Project JjamJjami의 게임</span><span class="en">A Project JjamJjami game</span></p><div class="links"><a href="privacy.html"><span class="ko">개인정보처리방침</span><span class="en">Privacy Policy</span></a><a href="terms.html"><span class="ko">이용약관</span><span class="en">Terms of Service</span></a></div></article></div></section>
+</main>
+<footer><div class="wrap footer-row"><div><p>© 2026 Project JjamJjami</p><p>Google Play developer: Shuffle Apps</p></div><div><p><span class="ko">문의</span><span class="en">Contact</span> · <a href="mailto:keepswimming7998@gmail.com">keepswimming7998@gmail.com</a></p><p>Small games, made with care.</p></div></div></footer>
+<script>
+(function(){function setLanguage(lang){document.documentElement.lang=lang;document.getElementById("ko").setAttribute("aria-pressed",String(lang==="ko"));document.getElementById("en").setAttribute("aria-pressed",String(lang==="en"));document.querySelectorAll('a[href^="ace/"]').forEach(function(a){a.href=a.getAttribute("href").split("#")[0]+"#"+lang;});}document.getElementById("ko").addEventListener("click",function(){setLanguage("ko");});document.getElementById("en").addEventListener("click",function(){setLanguage("en");});if(navigator.language&&!navigator.language.toLowerCase().startsWith("ko"))setLanguage("en");})();
+</script>
 </body>
 </html>
